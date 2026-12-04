@@ -1,0 +1,447 @@
+{
+ "tech-at-oil-boiler-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Air Control Mechanical technician kneeling to service an oil boiler in a basement",
+  "caption": {
+   "headline": "Hands-on at the boiler.",
+   "note": "A tech in an Air Control shirt kneels at the burner, tools laid out beside him. Someone who works on your heat in person, not a call center."
+  },
+  "kind": "heating"
+ },
+ "oil-boiler-new-burner-1": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "New red-jacketed oil-fired boiler with burner and controls in a basement",
+  "caption": {
+   "headline": "A cast-iron oil boiler, set and wired.",
+   "note": "Burner mounted low, controls wired neatly at the side. A boiler set up this way is easy to service, so your heat stays easy to keep."
+  },
+  "kind": "boiler"
+ },
+ "wall-hung-boiler-copper-1": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Wall-mounted high-efficiency boiler with copper piping and valves on a basement wall",
+  "caption": {
+   "headline": "A wall-hung boiler with clean copper.",
+   "note": "Supply and return lines run straight in copper, with each valve within reach. It frees up floor space and is simple to service for years."
+  },
+  "kind": "boiler"
+ },
+ "boiler-manifold-expansion-tank-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Boiler zone manifold with yellow-handled valves and white expansion tank",
+  "caption": {
+   "headline": "Zone manifold and expansion tank.",
+   "note": "Each zone gets its own shutoff on one tidy header, with the expansion tank hung beside it. You can isolate one room loop without draining the house."
+  },
+  "kind": "boiler"
+ },
+ "oil-boiler-basement-1": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Gray oil-fired boiler with burner in a basement next to storage bins",
+  "caption": {
+   "headline": "An oil boiler fitted into a working basement.",
+   "note": "Set level against the block wall with room left to reach the burner. Your storage stays where it is and the heat comes back."
+  },
+  "kind": "boiler"
+ },
+ "boiler-near-boiler-piping-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Boiler with copper near-boiler piping and a pressure gauge in a block-walled mechanical room",
+  "caption": {
+   "headline": "Copper near-boiler piping, gauge up front.",
+   "note": "The piping rises in clean copper with the pressure gauge where you can read it. Easy to check means problems get caught early."
+  },
+  "kind": "boiler"
+ },
+ "commercial-boiler-room-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Row of commercial boilers with insulated piping in a mechanical room",
+  "caption": {
+   "headline": "A commercial boiler room, row by row.",
+   "note": "Several boilers lined up with insulated pipes and color-coded valves. A building that keeps its heat when one unit is down for service."
+  },
+  "kind": "commercial-boiler"
+ },
+ "gas-furnace-water-heater-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Gas furnace and water heater with shared metal vent piping in a lit basement",
+  "caption": {
+   "headline": "A furnace and water heater sharing a clean flue.",
+   "note": "The vent pipes join overhead in one straight run. Combustion gases leave the house the way they should."
+  },
+  "kind": "furnace"
+ },
+ "furnace-water-heater-brick-basement-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "New gray gas furnace next to a water heater in a brick basement",
+  "caption": {
+   "headline": "A new furnace beside the water heater.",
+   "note": "Set square on the floor with its vent and gas line plumbed in neatly. An old brick basement with a modern heart."
+  },
+  "kind": "furnace"
+ },
+ "high-efficiency-furnace-pvc-vent-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "High-efficiency gas furnace with white PVC vent pipes in a basement",
+  "caption": {
+   "headline": "A high-efficiency furnace with PVC venting.",
+   "note": "White plastic vent pipes mean the furnace pulls most of the heat out of its fuel. Lower bills each winter."
+  },
+  "kind": "furnace"
+ },
+ "furnace-media-air-cleaner-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Dark gray furnace with Trion air cleaner cabinet and water heater in basement",
+  "caption": {
+   "headline": "A furnace with a media air cleaner.",
+   "note": "A cabinet filter sits on the return so air is cleaned before it reaches the blower. Cleaner air and a blower that lasts."
+  },
+  "kind": "furnace"
+ },
+ "oil-furnace-green-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Green oil-fired furnace with metal flue in a basement",
+  "caption": {
+   "headline": "An oil furnace, wrapped and vented.",
+   "note": "The supply plenum is sealed in foil tape and the flue runs straight to the chimney. Warm air goes to the rooms, not the basement."
+  },
+  "kind": "furnace"
+ },
+ "furnace-duct-transition-1": {
+  "w": 1920,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Gray furnace with metal flue pipe fitted into a narrow basement corner",
+  "caption": {
+   "headline": "A furnace tucked into a tight corner.",
+   "note": "The flue and duct transitions were bent to fit the space, not the other way round. A good install in a small room."
+  },
+  "kind": "furnace"
+ },
+ "furnace-from-above-1": {
+  "w": 1920,
+  "h": 2560,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Overhead view of a gray furnace with flue pipe and ductwork",
+  "caption": {
+   "headline": "The same furnace, seen from the stairs.",
+   "note": "Flue, duct and gas lines all meet the unit cleanly. What you see from the stairs is tidy work."
+  },
+  "kind": "furnace"
+ },
+ "horizontal-air-handler-crawlspace-1": {
+  "w": 1125,
+  "h": 750,
+  "sizes": [
+   480,
+   960,
+   1125
+  ],
+  "alt": "Horizontal air handler with insulated ductwork under a floor",
+  "caption": {
+   "headline": "An air handler hung sideways under the floor.",
+   "note": "Set on its side with insulated duct and a condensate line run to drain. You keep your living space; the comfort runs out of sight."
+  },
+  "kind": "air-handler"
+ },
+ "attic-air-handler-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Horizontal air handler and insulated ductwork under attic rafters",
+  "caption": {
+   "headline": "An air handler set in low attic space.",
+   "note": "Insulated duct wraps the unit under the rafters. Cool air reaches upstairs rooms that used to bake."
+  },
+  "kind": "air-handler"
+ },
+ "vertical-air-handler-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Vertical air handler with refrigerant and drain lines in a concrete basement",
+  "caption": {
+   "headline": "A tall air handler in the basement.",
+   "note": "Refrigerant lines and condensate drain are dressed along the cabinet. Nothing loose to trip on, nothing to drip."
+  },
+  "kind": "air-handler"
+ },
+ "mitsubishi-outdoor-unit-wall-1": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Mitsubishi Electric mini-split outdoor unit on a stand with covered line set",
+  "caption": {
+   "headline": "A Mitsubishi outdoor unit on a stand.",
+   "note": "Lifted off the ground on its own stand, with the line set in a white cover up the wall. Snow clears below and the lines are protected."
+  },
+  "kind": "mini-split"
+ },
+ "mini-split-vaulted-room-1": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Ductless mini-split indoor unit on a wall below a wood vaulted ceiling",
+  "caption": {
+   "headline": "A wall unit under a vaulted ceiling.",
+   "note": "Mounted high and level, with the line hidden in a slim cover. One room that used to be hard to keep comfortable now is."
+  },
+  "kind": "mini-split"
+ },
+ "mitsubishi-outdoor-unit-house-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Mitsubishi outdoor heat pump unit on the side of a white clapboard house",
+  "caption": {
+   "headline": "A heat pump beside a white clapboard house.",
+   "note": "Mounted on the wall bracket with its own disconnect within reach. Heat and cooling from one quiet unit."
+  },
+  "kind": "heat-pump"
+ },
+ "fujitsu-outdoor-unit-pad-1": {
+  "w": 760,
+  "h": 508,
+  "sizes": [
+   480,
+   760
+  ],
+  "alt": "Fujitsu heat pump outdoor unit on a raised stand on a pad",
+  "caption": {
+   "headline": "A Fujitsu heat pump raised on its stand.",
+   "note": "Set on a pad and legs, away from leaves and snow. It keeps working when winter piles up."
+  },
+  "kind": "heat-pump"
+ },
+ "bosch-condenser-gravel-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Bosch outdoor condenser on raised pad over gravel beside a blue wall",
+  "caption": {
+   "headline": "A Bosch outdoor unit on a raised pad.",
+   "note": "Set on risers over gravel so water drains away. It keeps the unit level and dry."
+  },
+  "kind": "central-ac"
+ },
+ "twin-ac-condensers-brick-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Two central air condensers on a concrete pad beside a brick house",
+  "caption": {
+   "headline": "Two condensers on one pad.",
+   "note": "Two systems side by side on a level pad, each with its own disconnect. Upstairs and downstairs each get their own cooling."
+  },
+  "kind": "central-ac"
+ },
+ "rooftop-unit-american-standard-1": {
+  "w": 760,
+  "h": 508,
+  "sizes": [
+   480,
+   760
+  ],
+  "alt": "American Standard packaged rooftop unit on a snowy flat roof",
+  "caption": {
+   "headline": "An American Standard rooftop unit in winter.",
+   "note": "Set on the roof curb with the gas line run in. A business stays warm while the snow sits on the roof."
+  },
+  "kind": "commercial-rooftop"
+ },
+ "rooftop-unit-flat-roof-1": {
+  "w": 760,
+  "h": 508,
+  "sizes": [
+   480,
+   760
+  ],
+  "alt": "Packaged rooftop HVAC unit on a flat white commercial roof",
+  "caption": {
+   "headline": "A rooftop unit on a flat white roof.",
+   "note": "Sitting on its rails with gas and power run in. Heat and cooling for the space below, kept off the floor."
+  },
+  "kind": "commercial-rooftop"
+ },
+ "reznor-unit-heater-1": {
+  "w": 1920,
+  "h": 1280,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Reznor gas unit heater hung from a teal steel ceiling in a garage",
+  "caption": {
+   "headline": "A Reznor unit heater in a garage bay.",
+   "note": "Hung from the steel overhead, clear of trucks and lifts. Warm work space without giving up floor room."
+  },
+  "kind": "heating"
+ },
+ "warehouse-unit-heater-1": {
+  "w": 760,
+  "h": 508,
+  "sizes": [
+   480,
+   760
+  ],
+  "alt": "Suspended unit heater under the roof of a shop building",
+  "caption": {
+   "headline": "A unit heater over a shop floor.",
+   "note": "Hung high near the door where cold comes in. Warm air where the crew works."
+  },
+  "kind": "heating"
+ },
+ "pleated-filter-bank-1": {
+  "w": 1125,
+  "h": 750,
+  "sizes": [
+   480,
+   960,
+   1125
+  ],
+  "alt": "Rack of new pleated air filters in an air handler",
+  "caption": {
+   "headline": "A fresh bank of pleated filters.",
+   "note": "New filters set snug in the rack, no gaps around the edges. Air goes through them, not around them."
+  },
+  "kind": "filters"
+ },
+ "filter-rack-dated-1": {
+  "w": 760,
+  "h": 508,
+  "sizes": [
+   480,
+   760
+  ],
+  "alt": "New pleated filters in a rack with handwritten dates",
+  "caption": {
+   "headline": "Filters dated by hand.",
+   "note": "Each new filter is marked with its date. You can see when it was last changed."
+  },
+  "kind": "filters"
+ },
+ "old-furnace-open-panel-1": {
+  "w": 600,
+  "h": 600,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "Older gas furnace with front panel removed showing gas valve and wiring",
+  "caption": {
+   "headline": "An older furnace, panel off for diagnosis.",
+   "note": "The door is off and the gas valve and wiring are in plain view. Finding the cause before replacing anything."
+  },
+  "kind": "furnace"
+ },
+ "coil-and-parts-repair-1": {
+  "w": 1125,
+  "h": 750,
+  "sizes": [
+   480,
+   960,
+   1125
+  ],
+  "alt": "Heat exchanger coil, control panel and tools laid on a drop cloth",
+  "caption": {
+   "headline": "A coil and parts laid out on a drop cloth.",
+   "note": "Parts set on a sheet, not on your floor. Repairs done carefully and cleaned up."
+  },
+  "kind": "other"
+ }
+}
